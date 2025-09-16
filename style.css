@@ -1,0 +1,167 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url(assets/fonts/static/DMSans-Regular.ttf) format("truetype");
+}
+
+:root {
+  /*====== COLOR ======*/
+  --Purple100: hsl(254, 88%, 90%);
+  --Purple500: hsl(256, 67%, 59%);
+  --Yellow100: hsl(31, 66%, 93%);
+  --Yellow500: hsl(39, 100%, 71%);
+  --White: hsl(0, 0%, 100%);
+  --Black: hsl(0, 0%, 7%);
+
+  /*====== FONT SIZE ======*/
+  font-size: 62.5%;
+  --font-size: 1.8rem; /* 18px */
+  --font-size-lg: 2.4rem; /* 24px */
+  --font-size-xl: 2.8rem; /* 32px */
+  --font-size-xxl: 4rem; /* 48px */
+
+  /*====== TYPO ======*/
+  --font-family: "DM Sans", sans-serif;
+}
+
+main {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+}
+section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-areas:
+    "create-schedule social-media social-media schedule-social"
+    "create-schedule social-media social-media schedule-social"
+    "create-schedule social-media social-media schedule-social"
+    "create-schedule social-media social-media schedule-social"
+    "create-schedule manage-account maintain-consistent schedule-social"
+    "use-ai manage-account maintain-consistent schedule-social"
+    "use-ai manage-account maintain-consistent schedule-social"
+    "use-ai faster grow-follower grow-follower"
+    "use-ai faster grow-follower grow-follower"
+    "use-ai faster grow-follower grow-follower";
+  gap: 2rem;
+  width: 100%;
+  max-width: 80%;
+}
+
+.create-schedule {
+  background-color: var(--Yellow100);
+  font-size: var(--font-size-xxl);
+  grid-area: create-schedule;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5rem;
+  padding: 2rem;
+  border-radius: 1rem;
+}
+.create-schedule img {
+  width: 30rem;
+  margin-top: 1rem;
+}
+.create-schedule span {
+  color: var(--Purple500);
+}
+.create-schedule p {
+  max-width: 25rem;
+}
+
+.social-media {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: var(--font-size);
+  color: var(--White);
+  background-color: var(--Purple500);
+  border-radius: 1rem;
+  padding: 2rem;
+  grid-area: social-media;
+}
+.social-media span {
+  color: var(--Yellow500);
+}
+.social-media .AI {
+  font-size: var(--font-size-xxl);
+  max-width: 90%;
+}
+.social-media img {
+  width: 60%;
+}
+
+.schedule-social {
+  grid-area: schedule-social;
+  display: grid;
+  gap: 1rem;
+  grid-template-rows: 0.5fr 1fr 0.5fr;
+  background-color: var(--Purple100);
+  padding: 2rem 0 2rem 2rem;
+  border-radius: 1rem;
+}
+.schedule-social img {
+  display: block;
+  margin-left: auto;
+  width: 100%;
+  height: 100%;
+}
+.schedule-social p {
+  font-size: var(--font-size-xl);
+  color: var(--Black);
+  font-weight: 700;
+}
+
+.use-ai {
+  grid-area: use-ai;
+  background-color: var(--Yellow500);
+}
+.use-ai img {
+  width: 100%;
+  height: 30rem;
+  object-fit: cover;
+}
+.use-ai p {
+  padding: 2rem;
+  font-size: var(--font-size-xl);
+  color: var(--Black);
+  font-weight: 700;
+}
+
+.manage-account {
+  grid-area: manage-account;
+}
+
+.maintain-consistent {
+  grid-area: maintain-consistent;
+}
+
+.faster {
+  grid-area: faster;
+}
+
+.grow-follower {
+  grid-area: grow-follower;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
